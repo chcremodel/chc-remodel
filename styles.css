@@ -1,0 +1,79 @@
+:root {
+  --primary-color: #CF671D; /* Burnt orange */
+  --secondary-color: #171717; /* Dark charcoal */
+  --accent-color: #F2A51F; /* Gold */
+  --background-color: #F4F3EF; /* Cream */
+  --text-color: #333333;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: var(--secondary-color);
+}
+
+nav {
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--secondary-color);
+}
+
+nav a {
+  color: var(--secondary-color);
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 20px;
+}
+
+nav a:hover {
+  color: var(--primary-color);
+}
+
+.button {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.button:hover {
+  background-color: var(--accent-color);
+  color: var(--secondary-color);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+table, th, td {
+  border: 1px solid var(--secondary-color);
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: var(--accent-color);
+  color: var(--secondary-color);
+}
